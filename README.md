@@ -6,11 +6,11 @@
 | --- | --- | --- |
 | Media | Download torrented TV shows automatically and transfer them | [Link](https://github.com/IamOumarIbrahim/downloadcc-vlc-streamer) |
 |  | Download many pictures from pinterest | [Link](https://github.com/IamOumarIbrahim/pinterest-mass-downloader-gui) |
-|  | Find images with the same colors as some image(s) | [Link](https://github.com/IamOumarIbrahim/pin-palette) |
 |  | Make beautiful video tutorials of a python app | [Link](https://github.com/IamOumarIbrahim/Demotive) |
 |  | Extract 3D models from a meshy profile | [Link](https://github.com/IamOumarIbrahim/meshydownloader-glb-extractor) |
 | Automation | Make automation scripts using simple blocks | [Link](https://github.com/IamOumarIbrahim/macroblock-visual-automation) |
 |  | Automatically finish discord quests | [Link](https://github.com/IamOumarIbrahim/discord-quest-simulator) |
+| Hardware | Control a Hiwonder uHand UNO robotic hand from a PC over Bluetooth LE | [Link](https://github.com/IamOumarIbrahim/handmove) |
 | University | Download course resources automatically from BlackBoard | [Link](https://github.com/IamOumarIbrahim/blackboard-api) |
 |  | Register into university classes using a watcher | [Link](https://github.com/IamOumarIbrahim/class-watcher-uos) |
 
@@ -23,6 +23,12 @@
 | Accepted | International Conference on Artificial Intelligence Science and Applications in Industry and Society (CAISAIS 2026) | [Link](https://github.com/IamOumarIbrahim/lightweight-driver-behavior-detection) |
 |  | International Conference on AI-Driven Smart Systems and Ubiquitous Computing (ICAUC 2027) | [Link](https://github.com/IamOumarIbrahim/pruning-missed-detection) |
 |  | IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT 2026) | [Link](https://github.com/IamOumarIbrahim/ieee-aiot) |
+| Projects | Bad-label unlearning and neuron merging in YOLO detectors | [Link](https://github.com/IamOumarIbrahim/neuron-merging-unlearning-yolo) |
+|  | Group moves from one-flip greedy optima in binary least squares | [Link](https://github.com/IamOumarIbrahim/stringart-local-search) |
+|  | Filography string art generation and recognition benchmarks | [Link](https://github.com/IamOumarIbrahim/threading) |
+|  | Supervised-autonomy multimodal UAV search and rescue system | [Link](https://github.com/IamOumarIbrahim/manar-search-rescue-drone) |
+|  | DriveSafe edge-cloud driver monitoring on Raspberry Pi 5 | [Link](https://github.com/IamOumarIbrahim/Senior-design-project) |
+|  | Spatial ROI compression benchmark for real-time driver monitoring | [Link](https://github.com/IamOumarIbrahim/ROI-DMS) |
 
 
 ## Stack
