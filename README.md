@@ -10,9 +10,7 @@
 |  | Extract 3D models from a meshy profile | [Link](https://github.com/IamOumarIbrahim/meshydownloader-glb-extractor) |
 | Automation | Make automation scripts using simple blocks | [Link](https://github.com/IamOumarIbrahim/macroblock-visual-automation) |
 |  | Automatically finish discord quests | [Link](https://github.com/IamOumarIbrahim/discord-quest-simulator) |
-| Hardware | Control a Hiwonder uHand UNO robotic hand from a PC over Bluetooth LE | [Link](https://github.com/IamOumarIbrahim/handmove) |
-| University | Download course resources automatically from BlackBoard | [Link](https://github.com/IamOumarIbrahim/blackboard-api) |
-|  | Register into university classes using a watcher | [Link](https://github.com/IamOumarIbrahim/class-watcher-uos) |
+
 
 ## Research
 
